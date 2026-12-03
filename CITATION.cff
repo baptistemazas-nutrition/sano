@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si cet outil vous a servi dans un travail publié, merci de le citer comme indiqué ci-dessous."
+type: software
+title: "Sano : outil numérique de prévention en santé"
+abstract: >-
+  Outil numérique de prévention en santé, en développement.
+authors:
+  - family-names: Mazas
+    given-names: Baptiste
+repository-code: "https://github.com/baptistemazas-nutrition/sano"
+url: "https://baptistemazas-nutrition.github.io/sano/"
+keywords:
+  - prévention
+  - santé numérique

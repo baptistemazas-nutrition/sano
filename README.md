@@ -10,6 +10,14 @@ Le projet est en développement.
 
 Application React (Vite, TypeScript, Tailwind CSS), construite et publiée avec GitHub Pages à chaque mise à jour.
 
+## Comment citer
+
+Pour citer Sano dans un article, une thèse ou un mémoire :
+
+Mazas B. Sano : outil numérique de prévention en santé [logiciel en ligne]. 2026. https://github.com/baptistemazas-nutrition/sano
+
+Le fichier [CITATION.cff](CITATION.cff) donne ces informations dans un format que lisent les gestionnaires de références comme Zotero ; sur GitHub, le bouton « Cite this repository » les met en forme (APA, BibTeX). Le code est archivé à long terme par [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/baptistemazas-nutrition/sano).
+
 ## Propriété intellectuelle
 
 © 2025-2026 Baptiste Mazas, tous droits réservés. Le site se consulte librement. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE).
